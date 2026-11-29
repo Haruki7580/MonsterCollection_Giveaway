@@ -1,0 +1,13 @@
+{
+  "version": "v32",
+  "date": "2026-11-29",
+  "title": "画像から名前を読み取る（当選者ルーレット・指定モンスター配布）",
+  "title_en": "Read names from images (Winner Roulette and Chosen Monster)",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "「人数が多いとき（まとめて入れる）」に「画像から名前を読み取る」を追加しました。スクリーンショットを選ぶか、貼り付け（Ctrl+V）かドラッグで入れると、画像の中の名前を読み取って、下の貼り付け欄に入れます。直してから「名簿に追加」を押してください。画像はこの端末の中だけで読み取り、外には送りません（初回だけ読み取りエンジンをネットから読み込みます）。暗い背景の画像は自動で白黒反転して読みます",
+      "text_en": "Added \"Read names from an image\" to \"Many participants (add them in bulk)\". Choose a screenshot, paste it (Ctrl+V) or drag it in, and the names in the image are read into the paste box below; fix them if needed and press \"Add to the list\". Images are read only inside your device and are not uploaded (the reading engine is downloaded from the internet the first time only). Images with a dark background are inverted automatically"
+    }
+  ]
+}
