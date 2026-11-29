@@ -1,0 +1,23 @@
+{
+  "version": "v30",
+  "date": "2026-11-29",
+  "title": "参加者が多いときのまとめ入力（当選者ルーレット・指定モンスター配布）",
+  "title_en": "Bulk entry for many participants (Winner Roulette and Chosen Monster)",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "当選者ルーレットと指定モンスター配布に「人数が多いとき（まとめて入れる）」を追加しました。①人数を入れるだけで「1番〜N番」の名簿を作る ②CSV・テキストファイルの読み込み（UTF-8・Shift-JIS対応、CSVは1列目を名前として読み、見出しの行は自動で飛ばします） ③カンマ・読点・タブ・スペース2つ以上・改行で区切った貼り付けと、重複の自動削除（「整える」ボタン）",
+      "text_en": "Added \"Many participants (add them in bulk)\" to Winner Roulette and Chosen Monster: (1) enter a number of people to make a \"1, 2, 3…\" list, (2) load CSV / text files (UTF-8 and Shift-JIS; for CSV the first column is read as the name and a header row is skipped automatically), (3) paste names separated by commas, tabs, 2+ spaces or new lines, with automatic duplicate removal (\"Tidy up\" button)"
+    },
+    {
+      "type": "改善",
+      "text": "名簿の上限を200人から1000人にしました（指定配布の枠も1000まで）。1行に区切り文字付きで貼り付けたときも、自動で1人ずつに分かれます",
+      "text_en": "Raised the participant limit from 200 to 1000 (Chosen Monster slots too). Pasting a single line with separators now splits into one name per row automatically"
+    },
+    {
+      "type": "改善",
+      "text": "人数が多くてホイールの文字が読めないとき（63人以上）だけ、回っている間は今の名前を大きく表示します。62人以下のときは今までどおりです。1000人でも重くならないよう、細かい区切り線は省略しました",
+      "text_en": "Only when there are too many people for the wheel text to be readable (63 or more), the current name is shown large while the wheel spins. With 62 or fewer it works as before. Thin divider lines are skipped so it stays smooth with up to 1000 people"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": "v31",
+  "date": "2026-11-29",
+  "title": "演出①に「虹」を追加（青 → 赤 → 虹）",
+  "title_en": "Effect ① gets a rainbow ending (blue → red → rainbow)",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "演出①「割れる（紫の空）」に虹の演出を追加しました。赤になったとき、さらに一定の確率で、赤で1体が割れたあと、残りの2体のうちもう1体も割れて、虹の背景で最後の1体だけがずっと回り続け、確定で当選します。「赤のうち、虹になる確率」を設定で選べます（初期値10%）。「虹で試す」ボタンで確認できます",
+      "text_en": "Added a rainbow version to effect ① (Shatter, purple sky). When it turns red, there is now a chance that after one monster shatters in red, another of the remaining two shatters as well, and the last one spins alone on a rainbow background and is the guaranteed winner. You can set \"Chance of rainbow when red\" in Settings (default 10%) and check it with the \"Try rainbow\" button"
+    }
+  ]
+}
