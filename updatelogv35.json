@@ -1,0 +1,23 @@
+{
+  "version": "v35",
+  "date": "2026-11-29",
+  "title": "伝説レアの演出⑦「昇格チャレンジ」を追加",
+  "title_en": "New legend effect ⑦: Promotion Challenge",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "伝説レアの演出⑦「昇格チャレンジ」を追加しました。「昇格チャレンジ」の文字のあと、毎回ランダムに選ばれた伝説キャラが、確率が高い（出やすい）順から並んで下から上がってきます。自動でも進みますが、連打すると昇格が速くなります",
+      "text_en": "Added legend effect ⑦ \"Promotion Challenge\". After the title, randomly chosen Legend monsters rise from the bottom, lined up from the most common to the rarest. It advances by itself, and tapping fast speeds up the promotion"
+    },
+    {
+      "type": "新機能",
+      "text": "ランダムに何体かの伝説が並び、当たったモンスターがその中に入ります。そこで止まって当選するか、1つ上まで昇格してから1つ戻って当選します",
+      "text_en": "A few random Legend monsters are lined up with the one you won among them. Either it stops there, or it is promoted one step higher and then drops back one step to end on the winner"
+    },
+    {
+      "type": "新機能",
+      "text": "PCはマウスの左クリック／タッチパッドのタップ、スマホ・タブレット・iPadは画面タッチで連打できます（Space／Enterキーでも可）。日本語・英語の両方に対応し、設定にON/OFFと「試す」ボタンもあります",
+      "text_en": "Tap fast with a left mouse click or touchpad tap on PC, or by touching the screen on phones, tablets and iPads (the Space / Enter key works too). Works in Japanese and English, with an ON/OFF switch and a \"Try\" button in Settings"
+    }
+  ]
+}
