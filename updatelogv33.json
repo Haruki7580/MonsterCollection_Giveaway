@@ -1,0 +1,23 @@
+{
+  "version": "v33",
+  "date": "2026-11-29",
+  "title": "画像読み取りを廃止し、チャットから名前を取り出す方法に変更",
+  "title_en": "Image reading removed; names can now be picked out of copied chat",
+  "changes": [
+    {
+      "type": "変更",
+      "text": "v32 で入れた「画像から名前を読み取る」は、読み取りの精度が足りないため廃止しました",
+      "text_en": "The \"Read names from an image\" added in v32 has been removed because its reading accuracy was not good enough"
+    },
+    {
+      "type": "新機能",
+      "text": "「人数が多いとき（まとめて入れる）」に「チャットのコピーから名前だけ取り出す」を追加しました。参加者に「参加」などと書き込んでもらい、そのチャットをコピーして貼ると、書き込んだ人の名前だけを取り出します（Discord の名前と時刻の行、「名前: 発言」、「[時刻] 名前: 発言」の形に対応。「この言葉を書いた人だけ」で絞り込めます）。BOT／APP は自動で外します",
+      "text_en": "Added \"Pick out just the names from copied chat\" to \"Many participants (add them in bulk)\". Ask people to write something like \"join\" in chat, copy the chat and paste it, and only the names of the people who wrote are picked out (supports Discord name/time lines, \"Name: message\" and \"[time] Name: message\"; you can filter by a word). BOT / APP accounts are skipped automatically"
+    },
+    {
+      "type": "改善",
+      "text": "Discord のメンバー一覧をコピーして貼ったときの「オンライン — 12」のような見出しや、BOT・APP の行を、自動で取り除くようにしました",
+      "text_en": "When you paste a copied Discord member list, headings such as \"Online — 12\" and BOT / APP lines are now removed automatically"
+    }
+  ]
+}
