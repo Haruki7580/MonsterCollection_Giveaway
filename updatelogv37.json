@@ -1,0 +1,33 @@
+{
+ "version": "v37",
+ "date": "2026-12-02",
+ "title": "カードめくり・宝箱えらび・数字ゲームを追加",
+ "title_en": "Card flip, chest pick and number games added",
+ "changes": [
+  {
+   "type": "新機能",
+   "text": "「指定モンスター追加」を追加しました。ルーレット（抽選の対象の下）と「カード・宝箱」で、好きなモンスターを何体でも追加して抽選に入れられます。最初に追加すると分類の選択が外れ、指定したモンスターだけになります（全部消すと元に戻ります）。宝箱では、追加した伝説・幻が伝説・幻の宝箱から出ます。「数字ゲーム」では、当たった人への賞品モンスターを指定でき、当選と同時に名前つきで配布ログに記録されます。幻は「闇」「覚醒」も名前で選んで追加でき、選んだ変異のまま出ます。名前で検索して絞る方法に加えて、全モンスターの一覧から選んで追加することもできます",
+   "text_en": "Added \"Add chosen monsters\". On the Roulette (under Pool) and in Cards & Chests you can add any number of monsters to the draw. Adding the first one clears the category selection so only your chosen monsters appear (clearing all restores it). In chests, added Legend/Mythic monsters come out of Legend/Mythic chests. In Number Games you can set prize monsters for the winner, recorded to the distribution log with their name. Mythics can be added per variant (Normal / Dark / Awakened) and come out as chosen. Besides searching by name, you can also pick from a list of every monster"
+  },
+  {
+   "type": "新機能",
+   "text": "「カード・宝箱」タブを追加しました。【カードめくり】名前を何人でも入れて、順番にカードを選び、最後に一気に開いて結果を見られます。モンスターの種類・変異・レア度・レベル・凸は「抽選の対象」と同じ画面で選べます。全員が同じ確率で、1人1枚ずつ配ります",
+   "text_en": "Added the \"Cards & Chests\" tab. Card flip: enter any number of names, each picks a card in turn, then all cards are revealed at once. Choose monster type, variant, rarity, level and stars with the same panel as \"Pool\". Everyone gets one card with equal chances"
+  },
+  {
+   "type": "新機能",
+   "text": "【宝箱えらび】伝説・幻・ハズレの数を決めて宝箱を選びます。ハズレは何も起きません。伝説は伝説だけのルーレット→伝説の演出→履歴へ、幻は幻だけのルーレット→結果→履歴へ（演出なし）。当たったモンスターは配布ログに記録されます",
+   "text_en": "Chest pick: set the number of Legend, Mythic and Miss chests and pick one. Miss does nothing. Legend: Legend-only roulette, Legend effect, then the log. Mythic: Mythic-only roulette, result, then the log (no effect). Won monsters are saved to the distribution log"
+  },
+  {
+   "type": "新機能",
+   "text": "「数字ゲーム」タブを追加しました。【ビンゴ】Discordのチャットを貼り付けると、ホストの数字に一番近かった人を当選にします。【数字当て】ぴったり当てた人に「○○さん、あたり！！」と表示します。当たるまで数字は持ち越されます。Discordとはつながれないのでチャットをコピーして貼り付けてください",
+   "text_en": "Added the \"Number Games\" tab. Closest wins: paste a Discord chat and the person closest to the host's number wins. Exact guess: shows \"<name> got it!!\" for the exact hit, and the number carries over until someone hits it. The site cannot connect to Discord, so copy and paste the chat"
+  },
+  {
+   "type": "修正",
+   "text": "宝箱で伝説・幻を引くと画面が暗くなって動けなくなる不具合を直しました（Escキーでも閉じられます）。数字当ての「あたり！！」表示は約20秒で消え、次の数字を自分で入力するかランダムに決められるようにしました",
+   "text_en": "Fixed the screen going dark and stuck after drawing a Legend/Mythic chest (Esc also closes it). The \"got it!!\" banner in Exact guess now disappears after about 20 seconds, and the next number can be typed in yourself or randomized"
+  }
+ ]
+}
