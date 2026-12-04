@@ -1,0 +1,13 @@
+{
+  "version": "v40",
+  "date": "2026-12-05",
+  "title": "言語の切り替えボタンをヘッダーに移動",
+  "title_en": "Language switch moved to the header",
+  "changes": [
+    {
+      "type": "変更",
+      "text": "言語の切り替えを、設定の中から、ヘッダーのロゴと「配信モード（全画面）」ボタンの間に移しました。「日本語」と「English」が別々のボタンになり、どちらの言語で見ているときも、この2つのボタンだけは「日本語」「English」と表示されます。",
+      "text_en": "The language switch moved from Settings to the header, between the logo and the Stream mode button. The Japanese and English buttons are separate, and both always keep their own labels (日本語 / English) in either language."
+    }
+  ]
+}
