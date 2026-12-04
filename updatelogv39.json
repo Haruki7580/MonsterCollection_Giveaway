@@ -1,0 +1,28 @@
+{
+  "version": "v39",
+  "date": "2026-12-05",
+  "title": "クリスマス仕様を追加（12/26 0:00に自動で終了）",
+  "title_en": "Christmas mode added (ends automatically at 12/26 0:00 JST)",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "期間限定のクリスマス仕様を追加しました。いつものデザインはそのままに、色（緑と赤）、上部のイルミネーション、舞い落ちる雪、ロゴのサンタ帽、赤い「回す」ボタンなどの飾りを重ねています。",
+      "text_en": "A limited-time Christmas mode was added. The usual design stays the same, with a green-and-red palette, string lights on top, falling snow, a Santa hat on the logo and a red Spin button layered over it."
+    },
+    {
+      "type": "新機能",
+      "text": "ヘッダーの下に、クリスマス仕様の終了までのカウントダウンを表示します。どのタブを開いていても見える場所で、「イベント」タブのカウントダウンとは別です。",
+      "text_en": "A countdown to the end of Christmas mode now appears under the header, visible on every tab and separate from the Events tab countdown."
+    },
+    {
+      "type": "新機能",
+      "text": "日本時間の12/26 0:00になると、ページを開いたままでも自動で通常のデザインに戻ります（端末のタイムゾーンに関係なく同じ瞬間です）。飾りは12/1 0:00（日本時間）から表示されます。",
+      "text_en": "At 12/26 0:00 JST the page returns to the normal design automatically, even if it is left open (the same moment in every time zone). Decorations appear from 12/1 0:00 JST."
+    },
+    {
+      "type": "新機能",
+      "text": "設定に「クリスマス仕様」のON/OFFスイッチを追加しました。動きが苦手な人や、いつものデザインで使いたいときはOFFにできます。「軽量モード」をONにすると、雪とイルミネーションの動きも止まります。",
+      "text_en": "A Christmas mode ON/OFF switch was added in Settings. Turn it OFF to keep the normal look. Lite mode also stops the snow and light animations."
+    }
+  ]
+}

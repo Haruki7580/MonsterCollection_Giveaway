@@ -1,0 +1,58 @@
+{
+  "version": "v38",
+  "date": "2026-12-04",
+  "title": "伝説レアの演出のクオリティアップ（本家の動画に合わせて）",
+  "title_en": "Legend effects quality upgrade (matched to the original game footage)",
+  "changes": [
+    {
+      "type": "改善",
+      "text": "プレス機の部屋（演出②③⑤⑥）を本家の動画に合わせて作り直しました。溝のあるふくらんだ頭、円すいを重ねたバネ、オレンジの留め金、ティール色の柱、六角形の台、台の両脇の金床、雲のような大理石模様のキューブ（約190px）になりました。",
+      "text_en": "The press room (effects ②③⑤⑥) was rebuilt to match the original footage: ribbed flared heads, stacked-cone springs, orange brackets, teal pillars, a hexagonal platform with anvils, and a marble-cloud cube (about 190px)."
+    },
+    {
+      "type": "改善",
+      "text": "倉庫（演出②③⑤⑥）を、積み上がった段ボールの山、手前の箱、床のオレンジの光のある見た目にしました。",
+      "text_en": "The warehouse (effects ②③⑤⑥) now has stacked cardboard boxes, foreground boxes and an orange glow under the platform."
+    },
+    {
+      "type": "改善",
+      "text": "演出①：背景を、ぼやけた大きな煙に変えました（紫・青・赤で色が変わります）。モンスターを大きくし、当選モンスターの輪郭からドット絵風のギザギザの炎が立ち上るようにしました。",
+      "text_en": "Effect ①: the background is now a large, soft smoke (purple / blue / red). Monsters are bigger, and pixel-style jagged flames rise from the winning monster's outline."
+    },
+    {
+      "type": "改善",
+      "text": "演出③：画面のふちから虹が広がり、ガラスが割れるように白い線が走ってから、放射状の虹になる流れを追加しました。",
+      "text_en": "Effect ③: a rainbow now spreads from the screen edges, glass-like cracks flash, and then the radial rainbow bursts."
+    },
+    {
+      "type": "改善",
+      "text": "演出⑤：灰色の画面に星形の光が出て、黒の中へ線と点に縮んでいくテレビOFFの見た目にしました。",
+      "text_en": "Effect ⑤: a star-shaped flare now appears on a gray screen and shrinks into a line and a dot in the dark, like a TV switching off."
+    },
+    {
+      "type": "改善",
+      "text": "演出⑥：扉に金の唐草模様を追加し、キューブの色を本家と同じ「緑→水色→薄ピンク→ピンク→黄色」に直しました。設定画面の説明文も本家に合わせました（②の「黄色」の記述も修正）。",
+      "text_en": "Effect ⑥: gold scrollwork was added to the doors and the cube colors now match the original: green → light blue → pale pink → pink → yellow. Descriptions in Settings were corrected too (including ②)."
+    },
+    {
+      "type": "改善",
+      "text": "演出⑦：白い画面を、灰色の雲と白い放射状の光の見た目にしました。",
+      "text_en": "Effect ⑦: the white screen now has gray clouds with white radial rays."
+    },
+    {
+      "type": "修正",
+      "text": "演出①のブロック状の粒子（四角い炎）をやめて、やわらかい小さな丸い火の粉に変えました。ブロックが苦手な人でも見やすくなります。",
+      "text_en": "Effect ①: the block-shaped particles (square flames) were replaced with small, soft, round embers, which are easier on the eyes."
+    },
+    {
+      "type": "改善",
+      "text": "演出の動きを軽くしました。画面より大きな回転レイヤーを小さくしてGPUで動かし、モンスターの光や煙のぼかしなど毎フレーム計算していた重い処理を、固定の光や焼き込んだ画像に置き換えました。画面を覆うぼかし（タブの背景）や高解像度の描画も控えめにしています。",
+      "text_en": "Effects run lighter: oversized rotating layers were shrunk and moved to the GPU, and per-frame heavy work (monster glows, smoke blur) was replaced with static glows and pre-baked images. The blurred tab background and high-resolution canvas were also reduced."
+    },
+    {
+      "type": "新機能",
+      "text": "設定に「軽量モード」を追加しました。ONにすると、演出の背景の煙・光・火の粉・大理石模様などの飾りを減らします。カクカクするときに使ってください（設定は保存されます）。",
+      "text_en": "A \"Lite mode\" switch was added in Settings. When ON, it reduces effect decorations (smoke, glows, embers, marble texture). Use it if animations stutter (the setting is saved)."
+    }
+  ]
+}
