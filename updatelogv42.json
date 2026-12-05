@@ -1,0 +1,13 @@
+{
+  "version": "v42",
+  "date": "2026-12-05",
+  "title": "お試しルーレットにラック倍率（×2〜×64）を追加",
+  "title_en": "Luck multiplier (x2 to x64) added to the Trial Roulette",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "お試しルーレットに「ラック倍率」を追加しました。モンコレの2倍→4倍→8倍→16倍→32倍→64倍から1つ選ぶと、「自分のラック × 選んだ倍率」で抽選します（例: 2.5M × 8 = 20M）。選ばなくても使えます。同じ倍率をもう一度押すと選択を外せます。選んだ倍率は保存されます。",
+      "text_en": "The Trial Roulette now has a Luck multiplier. Pick one of the in-game 2x, 4x, 8x, 16x, 32x or 64x tiers to roll with \"your Luck x the tier\" (e.g. 2.5M x 8 = 20M). Selecting one is optional, pressing the same tier again unselects it, and your choice is remembered."
+    }
+  ]
+}

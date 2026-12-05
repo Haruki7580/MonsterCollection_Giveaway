@@ -1,0 +1,43 @@
+{
+  "version": "v41",
+  "date": "2026-12-05",
+  "title": "お試しルーレット・ニャンタクロース追加・軽量化",
+  "title_en": "Trial Roulette, Nyanta Claus added, and performance improvements",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "「お試しルーレット」を追加しました。配布ログには残らず、ラックを自由に決めて自分の運を試せます。ラックにはK・M・B・T・Qa・Qi・Sx・Sp・Oc・No・Dc などの英語の単位が使えます（例: 100K、2.5M、1.2B、3Qa）。1回・10連・100連・1000連があります。",
+      "text_en": "A \"Trial Roulette\" was added. Results are not saved to the giveaway log, and you can set Luck freely using English units such as K, M, B, T, Qa, Qi, Sx, Sp, Oc, No and Dc (e.g. 100K, 2.5M, 1.2B, 3Qa). Spin x1, x10, x100 or x1000."
+    },
+    {
+      "type": "新機能",
+      "text": "クリスマス限定の新しい伝説キャラ「ニャンタクロース」を図鑑に追加しました（出現率 1/150K、HP 46.7M、戦闘力 2.3M、ボス戦 HP 31,524、ボス戦 攻撃力 1,940）。ボス戦に編成して勝利すると、金チケットの入手率が1.2倍、虹チケットの入手率が1.5倍になります【重複不可】。ルーレットの抽選、伝説レアの演出、昇格チャレンジの並びにも対応しています。",
+      "text_en": "Added the Christmas-limited Legend \"Nyanta Claus\" to the Index (rate 1/150K, HP 46.7M, Power 2.3M, Boss HP 31,524, Boss ATK 1,940). Win a boss fight with it to get Gold Ticket chance x1.2 and Rainbow Ticket chance x1.5 [Does not stack]. It is also supported in the roulette, the Legend effects and the promotion challenge."
+    },
+    {
+      "type": "更新",
+      "text": "図鑑のJKとキングニドラの出現率を追加しました（JK 1/950K、キングニドラ 1/2M）。ルーレットの「レア補正」にも反映されます。",
+      "text_en": "Added the drop rates of JK (1/950K) and King Nidora (1/2M) to the Index. They are also reflected in the roulette's rarity weighting."
+    },
+    {
+      "type": "変更",
+      "text": "図鑑のステータスの並びを、「ボス戦 攻撃力 → ボス戦 HP」から「ボス戦 HP → ボス戦 攻撃力」に入れ替えました。通常時の「HP → 戦闘力」の順番は変えていません。",
+      "text_en": "In the Index, the boss stats are now shown as Boss HP then Boss ATK (previously Boss ATK then Boss HP). The normal HP then Power order is unchanged."
+    },
+    {
+      "type": "改善",
+      "text": "全機種で動きを軽くしました。図鑑は最初の数枚だけ先に表示して残りを少しずつ追加し、画像データを毎回HTMLに埋め込まないようにしました。「モンコレ色々情報」と「更新内容」は、画面の外にある部分の描画を後回しにしました。「更新内容」は新しい8件を先に表示し、過去の分はボタンで表示します。",
+      "text_en": "Faster on all devices. The Index draws the first few cards first and adds the rest gradually, and no longer re-embeds image data into the HTML each time. Monkore Info and Updates skip drawing off-screen parts, and Updates shows the newest 8 first with a button for older ones."
+    },
+    {
+      "type": "改善",
+      "text": "読み込みも軽くしました。更新ログを1つずつではなく12件ずつ同時に取得し、変わっていないデータは再ダウンロードしないようにしました。",
+      "text_en": "Loading is lighter too: update logs are fetched 12 at a time instead of one by one, and unchanged data is no longer downloaded again."
+    },
+    {
+      "type": "修正",
+      "text": "画面下の説明文にあった「JKとキングニドラは画像が未提供です」という古い記述を削除しました。",
+      "text_en": "Removed the outdated note in the footer saying that JK and King Nidora had no images."
+    }
+  ]
+}
