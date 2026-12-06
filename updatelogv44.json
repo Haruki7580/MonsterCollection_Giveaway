@@ -1,0 +1,38 @@
+{
+  "version": "v44",
+  "date": "2026-12-05",
+  "title": "オンライン配布：複数の配布・複数モンスター・複数当選者に対応",
+  "title_en": "Online Giveaway: multiple giveaways, multiple monsters and multiple winners",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "オンライン配布で、配布を何件でも同時に出せるようになりました。ほかの人の配布は、下にスクロールすると出てきます（受付中のものが上、抽選が終わったものが下に並びます）。一度に20件ずつ表示し、「さらに表示」で続きが出ます。",
+      "text_en": "Any number of giveaways can now be open at the same time. Scroll down to see other people's giveaways (open ones first, finished ones below). 20 are shown at a time, with a \"Show more\" button."
+    },
+    {
+      "type": "新機能",
+      "text": "一番上に、「配布されるモンスターで絞り込み」の検索を追加しました。受付中／終了での絞り込みもできます。",
+      "text_en": "A search box at the top filters giveaways by the monster being given away. You can also filter by Open / Finished."
+    },
+    {
+      "type": "新機能",
+      "text": "配布するモンスターを、最大10体まで並べられるようになりました。モンスターは、図鑑と同じ「No.001 カピト」の形式のグループ分けされた一覧から選べます。モンスターごとに、Lv（1〜9999）と凸（0〜10、伝説・幻のみ）を決められます。当選者は全員、並べたモンスターをすべてもらえます。",
+      "text_en": "Up to 10 monsters can be listed per giveaway, chosen from a grouped list in the Index format (\"No.001 Capito\"). Each monster has its own Lv (1-9999) and Limit Break (0-10, Legend/Mythic only). Every winner receives all listed monsters."
+    },
+    {
+      "type": "新機能",
+      "text": "当選する人数を決められるようになりました（1〜500人）。当選確率は「当選人数 ÷ 応募人数」で表示され、締め切り後は、重複なしで必要な人数を抽選します。複数の当選者がいる場合は、1人ずつ演出が流れ、最後に当選者の一覧が出ます。",
+      "text_en": "You can now set the number of winners (1-500). The win chance is shown as winners / entrants, and the draw picks that many different people. With several winners, each is revealed in turn and a full list follows."
+    },
+    {
+      "type": "修正",
+      "text": "主催者の確認を強化しました。主催者名または合言葉が違うと、画面側でも操作できません（Firebaseのルールが簡易のままでも、間違った入力は通りません）。主催者の権限は、配布ごとに別になりました。",
+      "text_en": "Stronger organizer checks: a wrong organizer name or passphrase is now rejected on screen too (even if the Firebase rules are still the simple ones). Organizer permission is now separate for each giveaway."
+    },
+    {
+      "type": "変更",
+      "text": "「リセット」と「新しい配布への切り替え」は、「この配布を削除」に変わりました。新しい配布は、いつでも「＋ 配布を作る」から追加できます。データの置き場所が変わったため、Firebaseのルールの貼り直しが必要です（firebase/SETUP.md）。",
+      "text_en": "\"Reset\" and \"Switch to a new giveaway\" became \"Delete this giveaway\"; new giveaways can be added any time with \"+ Create a giveaway\". The data location changed, so the Firebase rules must be pasted again (firebase/SETUP.md)."
+    }
+  ]
+}
