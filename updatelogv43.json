@@ -1,0 +1,38 @@
+{
+  "version": "v43",
+  "date": "2026-12-05",
+  "title": "オンライン配布を追加（全員でリアルタイム共有）",
+  "title_en": "Online Giveaway added (shared live with everyone)",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "「オンライン配布」タブを追加しました。このタブだけが、Firebase Realtime Databaseを通じて、開いている全員とリアルタイムに共有されます（ほかのタブは今までどおり、この端末の中だけで動きます）。",
+      "text_en": "An \"Online Giveaway\" tab was added. Only this tab is shared live with everyone who has it open through Firebase Realtime Database (all other tabs keep working locally as before)."
+    },
+    {
+      "type": "新機能",
+      "text": "誰でも、配布するモンスター・応募締め切り（日本時間）・当選者の受け取り期限・当選者を決める演出（スロット／フラッシュ）を決めて投稿できます。主催者名は必須で、「主催者：○○」として全員の画面に表示されます。",
+      "text_en": "Anyone can post a giveaway by choosing the monster, the entry deadline (JST), the claim-by date and the draw animation (slot / flash). The organizer name is required and is shown to everyone."
+    },
+    {
+      "type": "新機能",
+      "text": "応募には名前の入力が必要です（空欄では押せません）。同じ名前の二重応募はできず、応募の取り消しもできます。応募者一覧は、「応募者一覧」ボタンを押したときだけ表示され、もう一度押すと閉じます。現在の応募人数と、当選確率（％）も表示されます。",
+      "text_en": "A name is required to enter (the button is disabled while it is empty). The same name cannot enter twice, and you can cancel your entry. The entrants list is shown only when you press the button (press again to hide it), together with the current entry count and your win chance (%)."
+    },
+    {
+      "type": "新機能",
+      "text": "締め切り時刻になると自動で応募が終わり、抽選の演出が全員の画面で始まります。当選者の名前と「○月○日までに受け取ってください」が表示され、当選した人の画面だけに「当選しました」と出ます。全員に同じ結果が出るよう、結果は1回だけ保存されます。",
+      "text_en": "At the deadline, entries close automatically and the draw animation starts on everyone's screen. The winner's name and \"please claim by ○/○\" are shown, and only the winner sees a \"You won\" message. The result is saved only once so everyone sees the same winner."
+    },
+    {
+      "type": "新機能",
+      "text": "「リセット」と「新しい配布への切り替え」は、配布を作った本人だけが行えます（作った端末は自動で認証されます）。別の端末からは、主催者名と、投稿時に決めた合言葉が合ったときだけ操作できます。",
+      "text_en": "Only the person who created a giveaway can reset it or switch to a new one (the creating device is recognized automatically). From another device, the organizer name and the passphrase set at posting must match."
+    },
+    {
+      "type": "新機能",
+      "text": "接続がうまくいかないときのために、「接続の診断」を付けました。",
+      "text_en": "A \"Connection check\" was added to help when the connection does not work."
+    }
+  ]
+}
