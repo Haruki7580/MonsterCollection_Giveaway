@@ -1,0 +1,23 @@
+{
+  "version": "v45",
+  "date": "2026-12-07",
+  "title": "クリスマス限定の伝説レア演出⑧・配布専用URL",
+  "title_en": "Christmas-only Legend effect ⑧ and shareable giveaway links",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "クリスマス限定の伝説レアの演出「⑧プレゼント箱」を追加しました。雪とオーロラの夜に、サンタのそりが飛んできてプレゼント箱を落とし、箱が揺れて金色の光があふれ、ふたが飛ぶと白く光って、プレス機の部屋（氷色のキューブ）→倉庫で箱が開きます。画像は使わず、すべてコードで描いています。",
+      "text_en": "Added the Christmas-only Legend effect \"⑧ Gift box\". On a snowy aurora night, Santa's sleigh drops a gift box, it shakes and bursts with golden light, the lid flies off in a white flash, and then the press room (ice-blue cube) and the warehouse follow. Everything is drawn in code, with no images."
+    },
+    {
+      "type": "新機能",
+      "text": "⑧は、クリスマス期間（日本時間 12/26 0:00まで）だけ、ほかの演出といっしょに自動で選ばれます。設定にON/OFFスイッチと「試す」ボタンがあり、「試す」は期間外でも見られます。",
+      "text_en": "Effect ⑧ is chosen automatically with the other effects only during the Christmas period (until 12/26 0:00 JST). Settings have an ON/OFF switch and a \"Try it\" button, which works even outside the period."
+    },
+    {
+      "type": "新機能",
+      "text": "オンライン配布に、配布ごとの専用URLを追加しました。各配布の「🔗 リンクをコピー」を押すと、その配布だけを開くリンクがコピーされます。リンクで開くと、その配布がいちばん上に表示されて光り、「すべての配布を見る」で通常の表示に戻れます。",
+      "text_en": "Online Giveaway now has a link for each giveaway. Press \"🔗 Copy link\" on a giveaway to copy a link that opens only that one. Opening the link shows it at the top with a highlight, and \"See all giveaways\" returns to the normal view."
+    }
+  ]
+}
