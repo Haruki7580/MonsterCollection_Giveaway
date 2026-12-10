@@ -1,0 +1,23 @@
+{
+  "version": "v46",
+  "date": "2026-12-08",
+  "title": "ルールタブとDiscord鯖の案内を追加",
+  "title_en": "Rules tab and Discord server notice added",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "「ルール」タブを追加しました。このサイトが、モンコレとは一切関与していない非公式の、有志によるサイトであることや、モンコレ公式ディスコード鯖での告知・宣伝をしないこと、トラブルのときの連絡先を掲載しています。サイト作者が作ったディスコード鯖の案内（参加用のボタンつき）も載せています。",
+      "text_en": "Added a \"Rules\" tab. It explains that this site is unofficial, made by volunteers and unaffiliated with Monkore, asks people not to advertise it on the official Monkore Discord, and lists who to contact in case of trouble. It also includes the Discord server made by the site creator, with a Join button."
+    },
+    {
+      "type": "新機能",
+      "text": "「オンライン配布」のタブを開くと、最初にルールが表示されます。最後までスクロールすると「OK」ボタンが出て、押すとオンライン配布が開きます（一度OKすると、ルールが更新されるまでは、次からは表示されません）。",
+      "text_en": "Opening the \"Online Giveaway\" tab now shows the rules first. Scroll to the end and an \"OK\" button appears; pressing it opens the tab (once accepted, it is not shown again until the rules change)."
+    },
+    {
+      "type": "変更",
+      "text": "ヘッダーの下に、「サイト作者が作ったモンコレルーレットサイト用ディスコード鯖」の案内と「参加する」ボタンを常に表示するようにしました（URLは表示せず、ボタンから開きます）。クリスマス仕様の表示は、同じ行の中に小さくまとめました。",
+      "text_en": "A notice for the Discord server made by the site creator, with a \"Join\" button, is now always shown under the header (the URL is not displayed; the button opens it). The Christmas mode notice was shrunk into the same row."
+    }
+  ]
+}
