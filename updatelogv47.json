@@ -1,0 +1,28 @@
+{
+  "version": "v47",
+  "date": "2026-12-15",
+  "title": "新キャラ3体（ウィンター・サンタムW-25・ツクヨミ）と3体共闘の真の力を追加",
+  "title_en": "Added 3 new monsters (Winter, Santam W-25, Tsukuyomi) and the trio true power",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "伝説キャラ「ウィンター」「サンタムW-25」と、ボス「ツクヨミ」を追加しました。図鑑・ルーレット・お気に入りなどで使えます。ウィンターとサンタムW-25は画像がないため、図鑑には「画像提供なし」と表示されます（伝説レアの演出は画像のあるキャラだけで行います）。",
+      "text_en": "Added the Legend monsters \"Winter\" and \"Santam W-25\" and the boss \"Tsukuyomi\". They are available in the Pokédex-style dex, roulette, favorites and more. Winter and Santam W-25 have no image, so the dex shows \"No image provided\" (Legend effects only use monsters with images)."
+    },
+    {
+      "type": "新機能",
+      "text": "ニャンタクロース・ウィンター・サンタムW-25の3体をボス戦で同時に編成すると「真の力」が解放される、という効果を計算に反映しました（虹No.78/79/80相当）。「モンコレ色々情報」のボス戦の計算と、図鑑の各カードに表示されます。",
+      "text_en": "Added the \"true power\" unleashed when Nyanta Claus, Winter and Santam W-25 are fielded together in a boss battle (Rainbow No. 78/79/80 equivalent). It is shown in the Boss Battle calculator in the Info tab and on each dex card."
+    },
+    {
+      "type": "改善",
+      "text": "ボス「タイプ・ゼロ」「ツクヨミ」にも、図鑑でボス戦の攻撃力とHPが表示されるようになりました。",
+      "text_en": "Boss battle ATK and HP are now also shown for the bosses \"Type Zero\" and \"Tsukuyomi\" in the dex."
+    },
+    {
+      "type": "変更",
+      "text": "図鑑のカードのHPと戦闘力を、小数第2位まで表示するようにしました（例：20.93M）。",
+      "text_en": "HP and Power on dex cards are now shown to 2 decimal places (e.g. 20.93M)."
+    }
+  ]
+}
