@@ -1,0 +1,28 @@
+{
+  "version": "v48",
+  "date": "2026-12-15",
+  "title": "オンライン配布をCloud Firestoreに移行し、受け渡し連絡チャットと通知を追加",
+  "title_en": "Online Giveaway moved to Cloud Firestore; handover chat and notifications added",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "オンライン配布に「受け渡し連絡チャット」を追加しました。抽選が終わった配布のカードの下に表示され、書き込み・閲覧できるのは、主催者と当選者だけです。メッセージに「@」を打つと主催者名と当選者名の候補が出て、選ぶと「@名前 」が入ります。各メッセージの「返信」ボタンで、相手の@名前をワンタップで入力欄に入れられます。本文の@名前は色付きのバッジ（主催者は金、当選者は緑）で表示されます。",
+      "text_en": "Added a handover chat to Online Giveaway. It appears under a giveaway card after the draw, and only the organizer and the winners can read or write in it. Typing \"@\" in a message suggests the organizer and winner names; picking one inserts \"@name \". Each message has a Reply button that puts the sender's @name into the input in one tap. @names in messages are shown as colored badges (gold for the organizer, green for winners)."
+    },
+    {
+      "type": "新機能",
+      "text": "OS標準の通知に対応しました。「オンライン配布」の中の「🔔 当選・チャット通知をONにする」ボタンで、通知のON/OFFを切り替えられます（ブロック中のときは、その表示が出ます）。当選したとき、自分宛ての@メンションが届いたときに通知が出ます。同じ通知は1回だけ表示されます。スマホでは、通知をタップするとサイトが開きます。通知は、サイトのページを開いているときに届きます。",
+      "text_en": "Added OS-standard notifications. Use the \"🔔 Turn ON win & chat notifications\" button in Online Giveaway to switch them on or off (a Blocked state is shown if the browser blocks them). You get a notification when you win and when someone mentions you with @. Each notification is shown only once, and tapping it opens the site on phones. Notifications arrive while the site page is open."
+    },
+    {
+      "type": "変更",
+      "text": "オンライン配布のデータベースを、Realtime DatabaseからCloud Firestoreに移行しました。配布一覧は最初に20件だけ読み込み、「さらに表示」「最新を読み込む」で追加できます。応募者の一覧は、「応募者一覧」を開いたときだけ読み込みます。応募人数は配布ごとの数値で管理するので、読み込みが少なくなります。「オンライン配布」以外のタブに移ると、通信を止めます。見た目と、今までの機能（複数の配布、検索、複数モンスター、複数当選者、当選確率、締め切り後の自動抽選と演出、主催者の確認、配布専用URL、ルール確認、Discord案内）は、そのままです。",
+      "text_en": "The Online Giveaway database moved from Realtime Database to Cloud Firestore. Only the first 20 giveaways are loaded at first, and more can be added with \"Show more\" and \"Load newest\". The entrant list is loaded only when you open \"Entrants\". The entry count is kept as a number on each giveaway, so far fewer reads are needed, and all communication stops when you leave the tab. The look and all existing features (multiple giveaways, search, multiple monsters, multiple winners, win chance, automatic draw and animation after the deadline, organizer verification, dedicated giveaway URL, rules check, Discord notice) are unchanged."
+    },
+    {
+      "type": "改善",
+      "text": "抽選が同時に重ならないようにしました。締め切り後に「抽選権」を取れた1台だけが抽選し、結果は1回だけ保存されます。",
+      "text_en": "Draws can no longer overlap. After the deadline, only the one device that obtains the draw lease runs the draw, and the result is saved exactly once."
+    }
+  ]
+}
