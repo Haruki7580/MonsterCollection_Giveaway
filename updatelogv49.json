@@ -1,0 +1,23 @@
+{
+  "version": "v49",
+  "date": "2026-12-16",
+  "title": "新タブ「モンステ比較」（モンスターステータス比較）を追加",
+  "title_en": "Added the new \"Monster Status Comparison\" tab",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "新しいタブ「モンステ比較」（モンスターステータス比較）を追加しました。モンスターを選ぶと、戦闘力・HP・ボス戦の攻撃力とHPの差（差・倍率）がわかります。モンスターごとにLvと凸（伝説・幻）、変異（通常）も決められます。",
+      "text_en": "Added a new tab, \"Monster Status Comparison\". Pick monsters to see the difference (and ratio) in Power, HP, and Boss Battle ATK and HP. Lv, Limit Break (Legend/Mythic) and Variant (Regular) can be set per monster."
+    },
+    {
+      "type": "新機能",
+      "text": "A側とB側に、何体でも入れられます（1対1でも、2対1でも自由です）。体数が多い側は合計で比べます。「＋ 新しい比較を追加」を押すと、下に新しい比較が作られ、今までの比較は消えずに残ります（この端末に保存されます）。",
+      "text_en": "Each of Side A and Side B can hold any number of monsters (1 vs 1, 2 vs 1, anything), compared by total. Press \"+ Add a new comparison\" to create a new one below while keeping the existing ones (saved on this device)."
+    },
+    {
+      "type": "新機能",
+      "text": "ミコンとポンジャ（と、ニャンタクロース・ウィンター・サンタムW-25）は、「真の力」を発揮する／しないで分けて比べられます。真の力は、ボス戦の攻撃力とHPに反映されます。",
+      "text_en": "Mikon and Ponja (and Nyanta Claus, Winter and Santam W-25) can be compared with their true power unleashed or not. True power is reflected in the Boss Battle ATK and HP."
+    }
+  ]
+}
