@@ -1,0 +1,33 @@
+{
+  "version": "v49.5",
+  "date": "2026-12-17",
+  "title": "比較の共有リンク・図鑑の並べ替え強化・通信回数の見える化・お知らせの@time・A/B入れ替え",
+  "title_en": "Shareable comparisons, more dex sorting/filtering, usage counter, @time in notices, and A/B swap",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "モンステ比較の「この比較のリンクをコピー」を追加しました。DiscordなどにURLを貼ると、見た人が同じ比較を開けます（見た人の比較には、新しい比較として追加され、元の比較は消えません）。比較には名前も付けられます。",
+      "text_en": "Added \"Copy link to this comparison\" to Monster Compare. Paste the URL in Discord etc. and others can open the same comparison (it is added as a new comparison and their existing ones are kept). Comparisons can also be named."
+    },
+    {
+      "type": "新機能",
+      "text": "モンステ比較に「A↔Bを入れ替える」ボタンを追加しました。A側とB側の中身を、ワンタップで左右入れ替えできます。",
+      "text_en": "Added a \"Swap A↔B\" button to Monster Compare to swap the contents of Side A and Side B in one tap."
+    },
+    {
+      "type": "新機能",
+      "text": "イベントのお知らせの本文（管理者用）で、「@time」と入力する（または「日時を入れる」ボタンを押す）と、日時（年月日・時・分）と繰り返し（毎時間・毎日・毎週・2週間ごと・毎月・毎年）を設定して入れられるようにしました。お知らせには、日本時間の日時と、繰り返しの場合は次回の開催が表示されます。",
+      "text_en": "In the event notice body (admin), typing \"@time\" (or pressing the Insert date/time button) lets you set a date and time (year/month/day/hour/minute) and a repeat (hourly, daily, weekly, every 2 weeks, monthly, yearly). The notice shows the date/time in JST and, for repeats, the next occurrence."
+    },
+    {
+      "type": "改善",
+      "text": "図鑑の並び順に「ボス戦 攻撃力が高い順」「ボス戦 HPが高い順」「HPが低い順」「戦闘力が低い順」を追加しました。「真の力ありのみ」で絞り込むこともできます。",
+      "text_en": "Added sort options to the dex: Highest Boss ATK, Highest Boss HP, Lowest HP and Lowest Power. You can also filter to monsters that have a true power."
+    },
+    {
+      "type": "改善",
+      "text": "オンライン配布に、この端末の今日の通信回数（読み取り・書き込みの目安）を表示するようにしました。多くなると知らせます。接続の診断にも表示されます。",
+      "text_en": "Online Giveaway now shows this device's reads and writes for today (approximate) and warns when they get high. It is also shown in the connection diagnostics."
+    }
+  ]
+}
