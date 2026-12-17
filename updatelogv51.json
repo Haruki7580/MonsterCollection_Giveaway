@@ -1,0 +1,33 @@
+{
+  "version": "v50",
+  "date": "2026-12-18",
+  "title": "モンステ比較の強化（並べ替え・複製・ボス戦の目安）と、お知らせ@timeの拡張",
+  "title_en": "Monster Compare upgrades (reorder, duplicate, boss estimate) and extended @time in notices",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "モンステ比較に、比較の並べ替え（↑↓）と複製ボタンを追加しました。",
+      "text_en": "Added reorder (↑↓) and Duplicate buttons for comparisons in Monster Compare."
+    },
+    {
+      "type": "新機能",
+      "text": "モンステ比較に「ボス戦で勝てそうか（目安）」を追加しました。ボスの攻撃力とHPを入れる（または図鑑のボスから選ぶ）と、A側・B側それぞれが、ボスを倒すまでのターン数、倒されるまでのターン数、勝てそうかの判定（◎○✕）が出ます。計算式も画面に表示されます。スキル・防御・回復は入っていない、簡単な目安です。ボスの値は共有リンクにも入ります。",
+      "text_en": "Added \"Can we beat the boss? (rough guide)\" to Monster Compare. Enter the boss ATK and HP (or pick a dex boss) to see, for Side A and Side B, the turns to beat the boss, the turns until defeated, and a verdict (◎○✕). The formula is shown on screen. It is a simple estimate that ignores skills, defense and healing. Boss values are included in share links."
+    },
+    {
+      "type": "新機能",
+      "text": "お知らせの@timeを、見る人の端末の時刻で表示するようにしました（初期設定）。日時の表示をクリックすると、日本時間と端末の時刻を切り替えられます。",
+      "text_en": "@time in notices is now shown in the viewer's device time by default. Click the date/time to switch between Japan time and device time."
+    },
+    {
+      "type": "新機能",
+      "text": "お知らせの@timeに、繰り返しの終了日と、「この回だけ中止」する日を指定できるようにしました。管理者用の入力欄で、次の開催日の一覧から選べます。",
+      "text_en": "@time now supports an end date for repeats and cancelling individual occurrences. In the admin picker you can choose from a list of upcoming dates."
+    },
+    {
+      "type": "新機能",
+      "text": "お知らせの@timeに、次の開催までの「あと○日○時間」「あと○分○秒」のカウントダウンを表示するようにしました。",
+      "text_en": "@time now shows a countdown to the next occurrence (e.g. \"2d 3h left\", \"5m 10s left\")."
+    }
+  ]
+}

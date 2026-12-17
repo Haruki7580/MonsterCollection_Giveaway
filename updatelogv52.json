@@ -1,0 +1,18 @@
+{
+  "version": "v50.5",
+  "date": "2026-12-19",
+  "title": "モンステ比較：ボス戦時のHPと戦闘力を見やすく表示（「ボス戦で勝てそうか」は削除）",
+  "title_en": "Monster Compare: boss-battle HP and power shown clearly (\"Can we beat the boss?\" removed)",
+  "changes": [
+    {
+      "type": "改善",
+      "text": "モンステ比較の結果の表を「通常時」と「ボス戦時」に分けました。ボス戦時の戦闘力（攻撃力）とHPも、A側・B側の合計、差、倍率で比べられます。",
+      "text_en": "The Monster Compare result table is now split into \"Normal\" and \"In Boss Battle\". Boss-battle power (ATK) and HP can be compared too, with team totals, differences and ratios."
+    },
+    {
+      "type": "変更",
+      "text": "v50で追加した「ボス戦で勝てそうか（目安）」（判定ルールと計算式の表示）を削除しました。",
+      "text_en": "Removed the \"Can we beat the boss? (rough guide)\" panel (verdict rules and formula) added in v50."
+    }
+  ]
+}
