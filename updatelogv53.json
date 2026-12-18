@@ -1,0 +1,23 @@
+{
+  "version": "v51",
+  "date": "2026-12-19",
+  "title": "イベントに世界時間の表示と検索を追加／メニューの余白を修正",
+  "title_en": "World time display and search for events; menu spacing fix",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "イベントごとに、開始時刻を世界のいろいろな国・地域の時間（何年何月何日何時何分開始）で表示するようにしました。地域が多いので、イベントごとの欄はスクロールできます。",
+      "text_en": "Each event now shows its start time in many countries/regions (date and time). Since there are many regions, each event's list is scrollable."
+    },
+    {
+      "type": "新機能",
+      "text": "「世界時間検索」を追加しました。国・都市・略称（JST、PSTなど）・UTC+9のようなずれで検索すると、その地域の時間だけが、すべてのイベントに表示されます。検索は、この端末に記憶されます。",
+      "text_en": "Added \"World time search\". Search by country, city, code (JST, PST...) or offset like UTC+9, and only those regions are shown on every event. Your search is remembered on this device."
+    },
+    {
+      "type": "修正",
+      "text": "「色々配布」を開いたとき、メニューのボタンが少し上に寄って、下に余白ができていた問題を直しました。メニューのスクロールバーを隠して、上下の余白をそろえました。メニューは、指やトラックパッドのほか、マウスのドラッグでも横に動かせます。",
+      "text_en": "Fixed the menu buttons sitting slightly high with extra space below when \"Various Giveaways\" is opened. The menu's scrollbar is hidden so the spacing is even; the menu can still be scrolled by touch, trackpad, or by dragging with a mouse."
+    }
+  ]
+}
