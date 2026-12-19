@@ -1,0 +1,38 @@
+{
+  "version": "v52.5",
+  "date": "2026-12-21",
+  "title": "配布でも装備に対応／図鑑に「装備」ページ・お気に入り・比較へ追加／世界時間の強化／カレンダー／比較の順位表と画像保存",
+  "title_en": "Equipment in giveaways, Equipment page and favorites in the Index, stronger world time, calendar, and comparison ranking/image export",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "ルーレット、指定モンスター配布、カード・宝箱、オンライン配布でも、装備（力の腕輪・生命のお守り）に対応しました。配布する装備を選ぶと、結果の表示・配布ログ・コピーした文章に、装備と、装備をつけた戦闘力・HPが入ります。オンライン配布では、賞品のモンスターごとに装備を選べます。",
+      "text_en": "Equipment (Power Bracelet / Life Charm) is now supported in the Roulette, Specific Monster giveaway, Cards & Chests and Online Giveaway. Choose the equipment to give and results, the giveaway log and copied text include it, along with Power/HP with equipment. In Online Giveaway, equipment can be chosen per prize monster."
+    },
+    {
+      "type": "新機能",
+      "text": "図鑑に「モンスター」「装備」の切り替えを追加しました。装備のページには、力の腕輪・生命のお守り（％の一覧）と、守護の盾・狩人のポーチ・宝探しの鈴（詳細は情報が入り次第追加）を表示します。",
+      "text_en": "Added a Monsters / Equipment switch to the Index. The Equipment page shows the Power Bracelet and Life Charm (with all % levels) and the Guardian Shield, Hunter's Pouch and Treasure Hunter's Bell (details will be added when information is available)."
+    },
+    {
+      "type": "新機能",
+      "text": "図鑑のカードに、お気に入り（★）と「比較のA側へ／B側へ」ボタンを追加しました。お気に入りだけを表示することもできます。図鑑のLv・凸・変異・装備の設定のまま、モンステ比較に入ります。",
+      "text_en": "Index cards now have a favorite (★) button and \"To A / To B\" buttons for Monster Compare. You can show favorites only. Monsters are added with the Index's Lv, limit break, variant and equipment settings."
+    },
+    {
+      "type": "新機能",
+      "text": "モンステ比較に、順位表（全員を戦闘力・HP・ボス戦の値で並べる）と、「画像で保存」を追加しました。",
+      "text_en": "Added a ranking table (all monsters sorted by Power, HP or Boss Battle values) and \"Save as image\" to Monster Compare."
+    },
+    {
+      "type": "新機能",
+      "text": "イベントの世界時間に、終了時刻、★で固定した地域とこの端末の地域を上に出す機能、表示中の地域を文章でコピーするボタンを追加しました。",
+      "text_en": "The events' world time now shows end times, keeps pinned (★) regions and this device's region on top, and has a button to copy the shown regions as text."
+    },
+    {
+      "type": "新機能",
+      "text": "イベントのタブに、カレンダー（日本時間・1か月）を追加しました。繰り返しのイベントの開催日と、「この回だけ」の中止・延期が見られます。",
+      "text_en": "Added a calendar (Japan time, one month) to the Events tab showing the dates of recurring events and individual cancellations/postponements."
+    }
+  ]
+}
