@@ -1,0 +1,28 @@
+{
+  "version": "v52",
+  "date": "2026-12-20",
+  "title": "装備（力の腕輪・生命のお守り）に対応／ミコン・ポンジャ・アヤツリッチ・ヤマタノコロチの数値を更新／表示を四捨五入に",
+  "title_en": "Equipment support (Power Bracelet / Life Charm), stat updates for Mikon, Ponja, Ayatsulich and Yamatano Korochi, and rounding display",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "装備「力の腕輪」（攻撃力+5%〜+47%）と「生命のお守り」（HP+4%〜+46%）に対応しました。図鑑と、モンステ比較（モンスターごと）で選べます。通常の戦闘力・HPも、ボス戦の攻撃力・HPも、装備の分が反映されます（ボス戦の数値は、装備をかけたあとに四捨五入）。装備をつけた数値は、実際のゲームと ±2 程度の誤差が出ることがあります。",
+      "text_en": "Added support for the equipment \"Power Bracelet\" (ATK +5% to +47%) and \"Life Charm\" (HP +4% to +46%). You can choose them in the Index and, per monster, in Monster Compare. They apply to normal Power/HP and to Boss Battle ATK/HP (Boss Battle values are rounded after applying equipment). Values with equipment may differ from the game by about ±2."
+    },
+    {
+      "type": "変更",
+      "text": "アヤツリッチは、通常・無凸・Lv.1で HP 241.2M・攻撃 12M に、ヤマタノコロチは HP 201M・攻撃 10M に上方修正されました。ミコンとポンジャは、真の力を発動しないとき HP 32.46M・攻撃 1.6M に修正され、真の力を発揮すると HP 241.2M・攻撃 12M になります。図鑑とモンステ比較に反映しました。ボス戦の体力・戦闘力は変わっていません。",
+      "text_en": "Ayatsulich is buffed to HP 241.2M / ATK 12M (regular, no LB, Lv.1), and Yamatano Korochi to HP 201M / ATK 10M. Mikon and Ponja are now HP 32.46M / ATK 1.6M without true power, and HP 241.2M / ATK 12M with true power unleashed. Reflected in the Index and Monster Compare. Boss Battle HP/ATK are unchanged."
+    },
+    {
+      "type": "変更",
+      "text": "K/M/B単位の数値表示を、小数第1位までの切り捨てから、四捨五入に変えました（例: 116.25M → 116.3M）。図鑑のカードは、小数第2位まで（四捨五入）で表示します。",
+      "text_en": "Numbers shown in K/M/B are now rounded instead of truncated (e.g. 116.25M → 116.3M). Index cards show two decimal places (rounded)."
+    },
+    {
+      "type": "変更",
+      "text": "「データ更新」の「計算ルール」の欄（計算式の一覧）を、非表示にしました。",
+      "text_en": "Hid the \"Calculation rules\" section (formula list) in Data Update."
+    }
+  ]
+}
