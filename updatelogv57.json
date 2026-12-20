@@ -1,0 +1,63 @@
+{
+  "version": "v54",
+  "date": "2026-12-23",
+  "title": "図鑑の詳細・成長グラフ・装備5種／中BOSSと装備・強化の書／再抽選・画像カード／OBS・アプリ／ほか",
+  "title_en": "Index details, growth charts and 5 equipment types; mid-bosses and enhancement books; redraw and image cards; OBS and app install; and more",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "図鑑のカードをタップすると、詳細が開きます。いまの設定の値、Lvごと・凸ごと・装備の段階ごとの値（通常・ボス戦）と、Lv1〜100の成長グラフが見られます。比較のA側／B側へ入れる、数値の誤差の報告もここからできます。",
+      "text_en": "Tapping an Index card opens details: current values, values by level, limit break and equipment level (normal and boss battle), and a Lv 1–100 growth chart. You can also add it to Compare or report a mismatch from there."
+    },
+    {
+      "type": "新機能",
+      "text": "モンステ比較に、成長グラフ（複数のモンスターを重ねて表示）を追加しました。",
+      "text_en": "Monster Compare now has a growth chart that overlays several monsters."
+    },
+    {
+      "type": "新機能",
+      "text": "図鑑に、所持の記録を追加しました。カードの「所持」にチェックすると、図鑑の上にコンプリート率が出ます。「持っているものだけ」「持っていないものだけ」の表示もできます。",
+      "text_en": "Added ownership tracking to the Index. Tick \"Owned\" on a card to see your completion rate at the top, and filter to owned / not owned only."
+    },
+    {
+      "type": "新機能",
+      "text": "図鑑の「装備」ページに、5種の装備の詳細を追加しました。力の腕輪（攻撃力5〜47%）、生命のお守り（HP 4〜46%）、守護の盾（被ダメージ軽減2〜44%）、狩人のポーチ（高級エサ+1個〜+9.4個）、宝探しの鈴（入手率×1.05〜×1.47）。※最大値は、成功率20%の書で7回すべて強化に成功した場合の効果です。",
+      "text_en": "The Index's Equipment page now shows details for all 5 equipment types: Power Bracelet (ATK 5–47%), Life Charm (HP 4–46%), Guardian Shield (damage reduction 2–44%), Hunter's Pouch (premium bait +1 to +9.4) and Treasure Hunter's Bell (drop rate ×1.05–×1.47). Maximum values assume all 7 enhancements succeed with the 20% books."
+    },
+    {
+      "type": "新機能",
+      "text": "「モンコレ色々情報」の上に、見たい項目へジャンプするボタンを付けました。「中BOSS」（出現・討伐報酬・入手率、宝探しの鈴の倍率ごとの入手率表）と、「装備と強化の書」（効果・発動条件・交換・強化のルール）の項目を追加しました。",
+      "text_en": "Added jump buttons to the top of the Info tab, plus new sections \"Mid-bosses\" (spawns, rewards, drop rates and a table by Treasure Hunter's Bell level) and \"Equipment and enhancement books\" (effects, conditions, trading and enhancement rules)."
+    },
+    {
+      "type": "新機能",
+      "text": "オンライン配布に、辞退による再抽選（主催者が、その人の枠だけ選び直す。履歴は公開）と、当選結果の画像カードの保存を追加しました。ルーレットの結果も、画像で保存できます。",
+      "text_en": "Online Giveaway now supports redrawing a single slot after a decline (organizer only; the history is public) and saving the result as an image card. Roulette results can be saved as images too. (Firestore rules updated: please paste firestore.rules again.)"
+    },
+    {
+      "type": "新機能",
+      "text": "配信ソフト（OBS）用のURLを作れるようにしました（設定から）。背景が透明になり、ルーレットの部分だけが映ります。",
+      "text_en": "You can now create a URL for streaming software (OBS) from Settings. The background is transparent and only the roulette is shown."
+    },
+    {
+      "type": "新機能",
+      "text": "アプリとして追加できるようになりました（設定の「アプリとして追加」）。ホーム画面から開けて、一度開いた画面は、電波が弱い場所でも表示できます。",
+      "text_en": "The site can now be added as an app (Settings → Add as an app). Open it from your home screen; screens you have opened once also work with a weak connection."
+    },
+    {
+      "type": "新機能",
+      "text": "イベントに、検索を追加しました。過去のイベントや、お知らせの本文も探せます。",
+      "text_en": "Added event search, including past events and notice text."
+    },
+    {
+      "type": "新機能",
+      "text": "図鑑のカードから、数値の誤差を報告できるようにしました。報告の文章をコピーして、Discordのサーバーへ案内します。",
+      "text_en": "You can report a stat mismatch from an Index card; the report text is copied and you are taken to our Discord server."
+    },
+    {
+      "type": "変更",
+      "text": "上部のメニューに、横スクロールバーを戻しました。左端の「◀」、右端の「▶」で、1つずつ動かせます。",
+      "text_en": "Restored the horizontal scrollbar on the top menu, and added ◀ / ▶ buttons at both ends to move one tab at a time."
+    }
+  ]
+}
