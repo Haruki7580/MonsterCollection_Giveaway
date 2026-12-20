@@ -1,0 +1,23 @@
+{
+  "version": "v53",
+  "date": "2026-12-22",
+  "title": "更新内容ページを、タイムライン型に刷新",
+  "title_en": "Updates page redesigned as a timeline",
+  "changes": [
+    {
+      "type": "改善",
+      "text": "「更新内容」ページを、タイムライン型に作り替えました。最新の2件を開いた状態で表示し、古い版は閉じておき、タップで開けます。v49.5 のような小数の版は、古いものを「v49系」にまとめます。",
+      "text_en": "The Updates page is now a timeline. The latest two versions are open, older ones are collapsed and can be opened by tapping. Older decimal versions such as v49.5 are grouped as \"v49.x\"."
+    },
+    {
+      "type": "新機能",
+      "text": "更新内容の検索と、種類（新機能・改善・変更・修正）での絞り込みを追加しました。種類ごとの件数も出ます。",
+      "text_en": "Added search and filtering by type (New, Improved, Changed, Fixed) with counts."
+    },
+    {
+      "type": "新機能",
+      "text": "前に見たときから増えた版に、「NEW」の印を出します。各版の「🔗」で、その版だけを開くリンクをコピーできます（Discordなどで、この版の変更点を案内できます）。",
+      "text_en": "Versions added since your last visit are marked \"NEW\". The 🔗 button on each version copies a link that opens just that version (handy for sharing in Discord)."
+    }
+  ]
+}
