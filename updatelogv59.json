@@ -1,0 +1,28 @@
+{
+  "version": "v56",
+  "date": "2026-12-25",
+  "title": "サイト全体の検索／配布のテンプレート保存／見た目の設定／グラフの画像保存",
+  "title_en": "Whole-site search, giveaway templates, appearance settings and chart image export",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "サイト全体の検索を追加しました。上の「🔍 検索」（または / キー、Ctrl+K）で開き、モンスター・イベント・更新内容・ルール・色々情報を、まとめて探せます。結果を押すと、その場所へ移動します。",
+      "text_en": "Added whole-site search. Open it with \"🔍 Search\" at the top (or the / key, Ctrl+K) to search monsters, events, updates, rules and info at once; selecting a result jumps to it."
+    },
+    {
+      "type": "新機能",
+      "text": "オンライン配布の作成フォームに、テンプレート保存を追加しました。賞品（モンスター・Lv・凸・装備）、当選人数、演出、締め切りまでの時間、受け取り期限までの日数を保存でき、ワンタップで呼び出せます（締め切りは、いまから数え直します）。",
+      "text_en": "Added templates to the Online Giveaway form. Save prizes (monster, Lv, limit break, equipment), number of winners, animation, time until the deadline and days until the claim date, and reuse them in one tap (the deadline is counted from now)."
+    },
+    {
+      "type": "新機能",
+      "text": "設定に「見た目」の項目を追加しました。文字の大きさ（小・ふつう・大・特大）、色の見分けやすさ（赤と緑を青とオレンジに）、動きを減らす（自動・減らす・減らさない）を選べます。",
+      "text_en": "Added appearance options to Settings: text size (small / normal / large / extra large), color-friendly mode (blue/orange instead of red/green) and reduce motion (auto / on / off)."
+    },
+    {
+      "type": "新機能",
+      "text": "モンステ比較の「画像で保存」に、成長グラフも入るようにしました。成長グラフ版には、グラフの「画像で保存」も付きました（選んだ範囲と線のまま保存します）。",
+      "text_en": "Monster Compare's \"Save as image\" now includes the growth chart, and the growth chart view has its own \"Save as image\" (saved with your chosen range and lines)."
+    }
+  ]
+}
