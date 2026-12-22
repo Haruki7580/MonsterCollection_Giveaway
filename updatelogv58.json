@@ -1,0 +1,43 @@
+{
+  "version": "v55",
+  "date": "2026-12-24",
+  "title": "図鑑の詳細でLvを1つずつ／成長グラフでモンスターを足して比較・ドアップ／モンステ比較のまとめ／同接数のタブ",
+  "title_en": "Level-by-level details, growth chart comparison with zoom, grouped Monster Compare, and a concurrent players tab",
+  "changes": [
+    {
+      "type": "新機能",
+      "text": "図鑑の詳細で、Lvごとの値を1レベルずつ（Lv1〜150）見られるようにしました。行をタップすると、そのLvの凸ごとの値と、装備の段階ごとの値に切り替わります。「Lvへ移動」で数字を入れて飛ぶこともできます。",
+      "text_en": "The Index details now list values for every level (Lv 1–150). Tap a row to switch the limit-break and equipment-level tables to that level, or type a level in \"Go to Lv\"."
+    },
+    {
+      "type": "新機能",
+      "text": "図鑑の成長グラフを、Lv1〜150のうち、好きな範囲（Lv何〜Lv何）で見られるようにしました。グラフの中で「＋ モンスターを追加」を押して、モンスターを選ぶと、そのモンスターの線が加わり、差が分かります。モンスターは、いくつでも足せます。Lv・凸・変異・真の力・装備も選べます。グラフの線にカーソルを合わせる（タップする）と、通常時とボス戦時の差が出ます。",
+      "text_en": "The Index growth chart now supports any level range within Lv 1–150. Press \"+ Add a monster\" inside the chart to add more monsters (unlimited) with their own level, limit break, variant, true power and equipment. Hover over (or tap) a line to see normal and boss-battle differences."
+    },
+    {
+      "type": "新機能",
+      "text": "成長グラフに「ドアップ」ボタンを付けました。画面いっぱいに大きく表示し、マウスのホイールで拡大・縮小できます。",
+      "text_en": "Added a \"Zoom in\" button to the growth chart. It fills the screen and supports zooming with the mouse wheel."
+    },
+    {
+      "type": "新機能",
+      "text": "「モンステ比較」に、「モンステ比較」と「モンステ比較（成長グラフ）」の2つの切り替えを付けました。成長グラフ版は、図鑑のものと同じ仕組みで、より大きく細かく見られます（ドアップつき）。内容は、この端末に保存されます。",
+      "text_en": "Monster Compare now has two views: the regular one and a growth chart version, with a larger chart, the same hover differences and zoom. Your setup is saved on this device."
+    },
+    {
+      "type": "新機能",
+      "text": "上のメニューに「📊 モンコレ同接数」のタブを追加しました。10分ごとに更新されるリアルタイムのカウンター、24時間ピークと歴代最高記録のカード、推移のグラフ（24時間／1週間、日本時間のホバー表示）、昨日のプレイ実績、ランキング・ジャンル評価をまとめています。",
+      "text_en": "Added a \"📊 Players online\" tab: a live counter updated every 10 minutes, cards for the 24-hour and all-time peaks, a trend chart (24 hours / 1 week, JST on hover), yesterday's play stats, and rankings/genre info."
+    },
+    {
+      "type": "新機能",
+      "text": "ウィンターとサンタムW-25の画像を追加しました。",
+      "text_en": "Added images for Winter and Santam W-25."
+    },
+    {
+      "type": "修正",
+      "text": "図鑑のカードの★（お気に入り）が見えにくかった問題を直しました。★を大きくして、カードの幅も広げ、ボタンが縦に折れないようにしました。",
+      "text_en": "Fixed the hard-to-see ★ (favorite) on Index cards: the star is larger, cards are wider and buttons no longer wrap vertically."
+    }
+  ]
+}
