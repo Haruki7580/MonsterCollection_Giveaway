@@ -1,0 +1,33 @@
+{
+ "version": "v57",
+ "date": "2026-12-25",
+ "title": "季節テーマ／図鑑ギャラリー／同接数の演出／抽選とイベントの実況",
+ "title_en": "Seasonal themes / Dex gallery / player-count effects / live draws and events",
+ "changes": [
+  {
+   "type": "新機能",
+   "text": "季節テーマの自動切り替えを追加しました。お正月（12/26〜1/7）、春（3〜5月）、夏（6〜8月）、ハロウィン（10/15〜31）、クリスマス（12/1〜25）で、色・背景・飾り・メッセージの帯が変わります。設定の「テーマ」で、自動・なし・好きな季節を選べます。",
+   "text_en": "Added seasonal themes: New Year (Dec 26–Jan 7), Spring (Mar–May), Summer (Jun–Aug), Halloween (Oct 15–31) and Christmas (Dec 1–25). Colors, background, decorations and a message banner change. Choose Auto, None or any season under Theme in Settings."
+  },
+  {
+   "type": "新機能",
+   "text": "図鑑に「ギャラリー」を追加しました。モンスターの大きな画像を一覧で見られ、分類とレア度で絞り込めます。画像を押すと拡大表示になり、矢印ボタン・左右キー・スワイプで前後に移動できます。「画像を保存」で、枠と名前とレア度の入ったPNGを保存できます。",
+   "text_en": "Added a Gallery to the Dex with large monster images, filtered by category and rarity. Tap one for a full-screen view, move with the arrow buttons, arrow keys or swipes, and save a PNG with a frame, name and rarity."
+  },
+  {
+   "type": "新機能",
+   "text": "ルーレットと当選者ルーレットの画面に「いま、○○人が遊んでいます！」を表示します。同接数が歴代最高の90%以上になると、1日1回、紙吹雪でお祝いします（「動きを減らす」と配信用画面では出ません）。",
+   "text_en": "The Roulette and Winner Roulette screens now show how many players are online. When it reaches 90% of the all-time peak, confetti celebrates once a day (not with Reduce Motion or in OBS mode)."
+  },
+  {
+   "type": "改善",
+   "text": "オンライン配布で、締め切りの60秒前から「あと○秒で抽選！」と表示します。抽選の演出で応募者の名前が流れるように、締め切り30秒前に、一覧を最大100件まで読み込みます（画面に出ている配布のみ）。",
+   "text_en": "Online giveaways now count down during the last 60 seconds. So names can scroll during the draw, up to 100 entrants are loaded 30 seconds before closing (only for giveaways on screen)."
+  },
+  {
+   "type": "新機能",
+   "text": "イベントの実況カードを追加しました。開始60秒前からカウントダウンし、「ボス戦が始まりました！」、終了までの残り時間を画面の上に表示します。閉じるボタンで消せます。オンライン配布の通知がONの人には、OSの通知も届きます（ページを開いている間だけ）。",
+   "text_en": "Added a live event card: a 60-second countdown, a start message and the time left, shown at the top of the screen and closable. If giveaway notifications are on, you also get a system notification (while the page is open)."
+  }
+ ]
+}
