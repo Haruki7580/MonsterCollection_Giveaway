@@ -1,0 +1,38 @@
+{
+ "version": "v59.5",
+ "date": "2026-12-25",
+ "title": "幻・ボスの専用演出／おみくじ10連／配布ログの切り替え",
+ "title_en": "Phantom and boss effects / 10 draws / log switch",
+ "changes": [
+  {
+   "type": "新機能",
+   "text": "おみくじで幻が当たると、New Year幻演出が流れます。月夜の水面、オーロラ、魔法陣、狐火が集まって、幻のモンスターが現れます。",
+   "text_en": "New Year phantom effect: moonlit water, aurora, a magic circle and spirit flames."
+  },
+  {
+   "type": "新機能",
+   "text": "ボスが当たると、New Yearボス演出が流れます。地鳴りとともに地面が割れ、火柱が上がり、下からボスがせり上がります。",
+   "text_en": "New Year boss effect: rumbling ground, cracks, pillars of fire and the boss rising from below."
+  },
+  {
+   "type": "新機能",
+   "text": "おみくじに10連を追加しました。上下5本ずつの筒を振り、「紙を見てみる」で10枚が一斉に開きます。伝説・幻・ボスは、演出のあとに結果が分かります。",
+   "text_en": "Added 10 draws to the omikuji. All ten open at once; legends, phantoms and bosses are revealed after their effects."
+  },
+  {
+   "type": "新機能",
+   "text": "おみくじに「配布先（任意）」を追加しました。おみくじとルーレットの両方で、「配布ログに残す」をオン・オフできます。",
+   "text_en": "Added a recipient field to the omikuji, and a Save to the log switch for both the omikuji and the roulette."
+  },
+  {
+   "type": "新機能",
+   "text": "設定に、伝説・幻・ボスの各演出のオン・オフと試し見を追加しました。試し見は、日本時間2027年1月1日0:00からできます。",
+   "text_en": "Added on/off and preview buttons for each effect in Settings. Preview unlocks Jan 1, 2027 0:00 JST."
+  },
+  {
+   "type": "修正",
+   "text": "おみくじの筒から細い線が出ていたのをやめ、紙だけが出るようにしました。",
+   "text_en": "Removed the thin stick from the tube; only the paper comes out now."
+  }
+ ]
+}
