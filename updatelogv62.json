@@ -1,0 +1,48 @@
+{
+ "version": "v59",
+ "date": "2026-12-25",
+ "title": "おみくじの演出を大幅パワーアップ（音つき）",
+ "title_en": "Bigger Omikuji animations with sound",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "お賽銭とおみくじの演出を作り込みました。五円玉がチャリンと入り、鈴を鳴らして二回手を打ち、おみくじ筒をガシャガシャ振って紙が出てきます。賽銭箱や筒の木の質感も足しました。",
+   "text_en": "Richer offering and omikuji animations: the coin clinks in, a bell rings, two claps, the tube rattles and the paper slides out, with better wood textures."
+  },
+  {
+   "type": "改善",
+   "text": "New Year伝説レア演出を作り直しました（約15秒）。太鼓と除夜の鐘、鳥居のトンネル、花火の連発、金の龍、初日の出、小判の雨、モンスターの影当てを経て、「伝説降臨」で登場します。スキップもできます。",
+   "text_en": "Rebuilt the New Year legend effect (about 15s): taiko and temple bell, a torii tunnel, fireworks, a golden dragon, first sunrise, a shower of gold coins and a silhouette reveal. Skippable."
+  },
+  {
+   "type": "新機能",
+   "text": "伝説レア演出に「連打して扉を開けろ！」を追加しました。画面の連打（パソコンはスペースかEnterでもOK）でゲージがたまり、金の扉にひびが入って、参・弐・壱で開きます。連打しなくても自動で進みます。集中線、稲妻、紙吹雪、祭り囃子も足しました。",
+   "text_en": "Added a tap-to-open golden door before the legend effect (Space/Enter also work; it advances on its own), followed by a 3-2-1 countdown. Also added speed lines, lightning, confetti and festival music."
+  },
+  {
+   "type": "新機能",
+   "text": "おみくじの演出に効果音を追加しました。上の「サウンド」をOFFにすると鳴りません。",
+   "text_en": "Added sound effects to the omikuji. Turn Sound off at the top to mute."
+  },
+  {
+   "type": "新機能",
+   "text": "おみくじの抽選設定に「指定モンスター追加」「出やすさ（均等／レア補正）」「変異とレベル（変異の重み・レベル・腕輪とお守り・凸）」を追加しました。当選カードには、Lv・変異・凸・HP・戦闘力も表示します。",
+   "text_en": "Added to the omikuji settings: specific monsters, odds (equal / rarity weighted), and variants and level (weights, level range, bracelet and charm, limit breaks). The result card now shows level, variant, limit breaks, HP and power."
+  },
+  {
+   "type": "改善",
+   "text": "お賽銭を入れると、初詣の場面が始まるようにしました。参道の階段を上り、鳥居をくぐって拝殿へ歩き、賽銭箱にお金を入れて、鈴を鳴らし、二礼二拍手一礼をします。足音などの音つきで、スキップもできます。",
+   "text_en": "Throwing an offering now plays a shrine visit: climb the stairs, walk to the hall, offer a coin, ring the bell and bow and clap. With sound, and skippable."
+  },
+  {
+   "type": "改善",
+   "text": "おみくじを振る場面を全画面にしました。両手で筒を持って激しく振り、ひっくり返すと棒が出て、紙がするすると出てきます。",
+   "text_en": "Shaking the omikuji is now full screen: both hands shake the tube, flip it, and the stick and paper come out."
+  },
+  {
+   "type": "改善",
+   "text": "伝説レア演出を作り込みました。初日の出に富士山が現れ、花火が打ち上がり、金の光の渦が集まってから、光の輪と鳳凰の翼とともに伝説モンスターが登場します。",
+   "text_en": "Richer legend effect: Mt. Fuji at sunrise, rising fireworks, a golden vortex, then shockwave rings and phoenix wings as the legend appears."
+  }
+ ]
+}
