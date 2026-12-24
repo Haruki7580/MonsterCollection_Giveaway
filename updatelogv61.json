@@ -1,0 +1,33 @@
+{
+ "version": "v58",
+ "date": "2026-12-25",
+ "title": "おみくじルーレット（お賽銭の演出／年越しの背景／New Year伝説演出）",
+ "title_en": "Omikuji Roulette (offering animation / New Year background / New Year legend effect)",
+ "changes": [
+  {
+   "type": "新機能",
+   "text": "「🎍 おみくじルーレット」タブを追加しました。日本時間の2027年1月1日 0:00に解禁されます。解禁前は、残り日数・時間・分・秒のカウントダウンが表示され、引くことはできません。",
+   "text_en": "Added the Omikuji Roulette tab. It unlocks at 0:00 JST on January 1, 2027. Until then it shows a countdown and cannot be drawn."
+  },
+  {
+   "type": "新機能",
+   "text": "このタブを開いている間だけ、背景が年越しの夜になります（夜空・鳥居・提灯の光・舞い散る雪と金箔）。別のタブに移ると、元の背景に戻ります。",
+   "text_en": "While this tab is open, the background becomes a New Year's Eve night with a torii, lanterns, snow and gold flakes. Other tabs look as usual."
+  },
+  {
+   "type": "新機能",
+   "text": "「お賽銭を入れる」を押すと、5円玉が賽銭箱に飛び込み、おみくじ筒がガシャガシャ振られ、傾いて紙が出てきます。「📜 紙を見てみる」を押すと、紙が大きく開いて当選モンスターが登場します。",
+   "text_en": "Throw an offering: a 5-yen coin flies into the box, the omikuji tube shakes, tilts and releases a paper. Open the paper to reveal your monster."
+  },
+  {
+   "type": "新機能",
+   "text": "レア度が「伝説キャラ」のモンスターが当たると、花火・初日の出・鳥居・金色の紙吹雪の「New Year伝説レア演出」が流れてから、カードが表示されます。スキップもできます。",
+   "text_en": "Legend-character monsters trigger a New Year legend effect (fireworks, first sunrise, torii and gold confetti) before the card appears. It can be skipped."
+  },
+  {
+   "type": "新機能",
+   "text": "抽選の対象を、分類とレア度のチェックで選べます。選んだモンスターの中から、同じ確率で1体が当たります。対象の数も表示します。",
+   "text_en": "Choose the draw pool by category and rarity. Each selected monster has an equal chance, and the pool size is shown."
+  }
+ ]
+}
