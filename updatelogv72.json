@@ -1,0 +1,13 @@
+{
+ "version": "v60.4",
+ "date": "2026-12-26",
+ "title": "モンスター画像をきれいに（No.061〜080）",
+ "title_en": "Sharper monster images (No.061–080)",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "通常図鑑のNo.061〜No.080の画像を、画質の良いものに差し替えました。これで通常図鑑の80体すべてが新しい画像になりました。",
+   "text_en": "Replaced the images of No.061–No.080 with higher-quality ones. All 80 regular monsters are now updated."
+  }
+ ]
+}

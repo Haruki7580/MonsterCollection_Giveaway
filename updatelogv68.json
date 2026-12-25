@@ -1,0 +1,23 @@
+{
+ "version": "v60",
+ "date": "2026-12-25",
+ "title": "新ボス「ヘラ」「ゼウス」を追加",
+ "title_en": "New bosses: Hera and Zeus",
+ "changes": [
+  {
+   "type": "新機能",
+   "text": "ボスに「ヘラ」を追加しました。HP 1B、戦闘力 51.8M。通常戦は生存中に他の味方の攻撃力＋10％、ボス戦は＋5％です。",
+   "text_en": "Added the boss Hera: HP 1B, ATK 51.8M. While she is up, other allies get ATK +10% in normal battles and +5% in boss battles."
+  },
+  {
+   "type": "新機能",
+   "text": "ボスに「ゼウス」を追加しました。HP 1B、戦闘力 51.8M。通常戦は最大4体を同時に攻撃し、敵を倒すたび攻撃力＋10％（最大3倍、ダウンで解除）。ボス戦は10％でダメージ3倍です。",
+   "text_en": "Added the boss Zeus: HP 1B, ATK 51.8M. Hits up to 4 enemies with ATK +10% per kill (max 3x); in boss battles each attack has a 10% chance of 3x damage."
+  },
+  {
+   "type": "変更",
+   "text": "ヘラとゼウスの画像は、まだありません。届き次第、追加します。",
+   "text_en": "Images for Hera and Zeus are not available yet and will be added later."
+  }
+ ]
+}
