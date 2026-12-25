@@ -1,0 +1,28 @@
+{
+ "version": "v59.6",
+ "date": "2026-12-25",
+ "title": "年越しカウントダウン画面／年賀状メーカー",
+ "title_en": "New Year countdown screen / card maker",
+ "changes": [
+  {
+   "type": "新機能",
+   "text": "年越しカウントダウン画面を追加しました。日本時間12月31日23:59にページを開いていると、全画面で秒読みが始まり、0:00に花火と「あけましておめでとう！」が出ます。「閉じる」で消せます。",
+   "text_en": "Added a New Year countdown screen. If the page is open at 23:59 JST on Dec 31, a full-screen countdown runs and fireworks appear at 0:00. It can be closed."
+  },
+  {
+   "type": "新機能",
+   "text": "おみくじタブの下に「年賀状メーカー」を追加しました。好きなモンスター、あいさつ、相手と自分の名前、ひとことを選んで、画像で保存できます。",
+   "text_en": "Added a New Year card maker at the bottom of the Omikuji tab: pick a monster, greeting, names and a message, then save it as an image."
+  },
+  {
+   "type": "改善",
+   "text": "年賀状メーカーで、年と「元旦」などの日付の文字、真ん中の絵文字を自由に変えられるようにしました。絵文字は、候補から選ぶか自分で入力でき、なしにもできます。",
+   "text_en": "In the card maker you can now change the year, the date text and the center emoji (pick one, type your own, or leave it out)."
+  },
+  {
+   "type": "改善",
+   "text": "年賀状メーカーのあいさつを、候補から選ぶだけでなく、自分でも入力できるようにしました。",
+   "text_en": "The card greeting can now be typed freely as well as picked from presets."
+  }
+ ]
+}
