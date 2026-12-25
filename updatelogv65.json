@@ -1,0 +1,23 @@
+{
+ "version": "v59.7",
+ "date": "2026-12-25",
+ "title": "お正月あそび（抽選会・福袋・除夜の鐘）",
+ "title_en": "New Year Games (draw party, lucky bag, temple bell)",
+ "changes": [
+  {
+   "type": "新機能",
+   "text": "「🎍 お正月あそび」タブを追加しました。タイマー付き抽選会では、参加者の名前を1行ずつ入れて、当選人数と秒数を決めると、時間になったら一人ずつ演出つきで発表します。",
+   "text_en": "Added the New Year Games tab. In the timed draw party, enter names, winner count and seconds; winners are announced one by one with effects."
+  },
+  {
+   "type": "新機能",
+   "text": "お正月の福袋を追加しました。1〜30体の数を選び、「一個ずつ取り出す」か「一気に取り出す」で開けます。抽選の対象は、分類とレア度で選べます。",
+   "text_en": "Added the lucky bag: choose 1–30 monsters and take them one at a time or all at once. The pool can be filtered by category and rarity."
+  },
+  {
+   "type": "新機能",
+   "text": "除夜の鐘を追加しました。夜の神社の鐘を、ボタンで撞きます。回数は108まで数えられ、この端末に保存されます。",
+   "text_en": "Added the temple bell: ring a bell at a night shrine. Your count toward 108 is saved on this device."
+  }
+ ]
+}

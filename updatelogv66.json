@@ -1,0 +1,18 @@
+{
+ "version": "v59.8",
+ "date": "2026-12-25",
+ "title": "追加機能を配信モード（全画面）に対応",
+ "title_en": "New features now work in stream mode",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "配信モード（全画面）の上のメニューに、「おみくじ」「お正月あそび」を追加しました。配信モードのまま切り替えられます。",
+   "text_en": "Added Omikuji and New Year Games to the stream mode menu."
+  },
+  {
+   "type": "改善",
+   "text": "配信モードでは、おみくじ・抽選会・福袋・除夜の鐘の文字やボタンを大きくし、抽選の細かい設定欄は隠して見やすくしました。",
+   "text_en": "In stream mode, text and buttons are larger and detailed draw settings are hidden."
+  }
+ ]
+}
