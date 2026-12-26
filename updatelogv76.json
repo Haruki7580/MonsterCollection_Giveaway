@@ -1,0 +1,18 @@
+{
+ "version": "v62",
+ "date": "2026-12-26",
+ "title": "モンスター絵馬を追加",
+ "title_en": "Monster wish plaques",
+ "changes": [
+  {
+   "type": "追加",
+   "text": "「お正月あそび」にモンスター絵馬を追加しました。相棒モンスターを選び、願い事（30文字まで）と名前（任意）を書いて奉納できます。絵馬はこの端末だけに12枚まで保存し、画像としても保存できます。絵馬に書く年と日付のことばは、一覧から選ぶか、自分で入力できます。",
+   "text_en": "Added Monster wish plaques to New Year Games. Pick a partner, write a wish (30 characters) and an optional name. Up to 12 plaques are kept on this device and each can be saved as an image. The year and day wording can be picked or typed."
+  },
+  {
+   "type": "改善",
+   "text": "強化の書の計算結果を、今の値と強化後の値を並べた見やすい表示にしました。上がった分と残り強化回数も表示します。",
+   "text_en": "The book calculator now shows the current and resulting values side by side, with the increase and attempts left."
+  }
+ ]
+}
