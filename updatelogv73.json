@@ -1,0 +1,23 @@
+{
+ "version": "v60.5",
+ "date": "2026-12-26",
+ "title": "お正月テーマを豪華に／振り返り映像の倍速／画像の更新",
+ "title_en": "A richer New Year theme / faster replay / new images",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "お正月テーマを作り直しました。背景に初日の出、富士山、青海波、門松、梅、鶴、凧、しめ縄が並び、パネルやボタンも紅白と金色になります。",
+   "text_en": "Rebuilt the New Year theme: first sunrise, Mt. Fuji, wave patterns, kadomatsu, plum blossoms, cranes, kites and a sacred rope, with red-and-gold panels and buttons."
+  },
+  {
+   "type": "新機能",
+   "text": "除夜の鐘の振り返り映像を、1倍・2倍・4倍で見られるようにしました。映像の下のボタンで切り替えます。",
+   "text_en": "The look-back movie can now play at 1x, 2x or 4x."
+  },
+  {
+   "type": "改善",
+   "text": "伝説13体、幻5体（通常の姿）、タイプ・ゼロとツクヨミの画像を、画質の良いものに差し替えました。",
+   "text_en": "Replaced the images of all 13 Legends, 5 Mythics (normal form), Type-ZERO and Tsukuyomi with higher-quality ones."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "version": "v61",
+ "date": "2026-12-26",
+ "title": "装備の数値入力と、強化の書の計算",
+ "title_en": "Typed equipment values and book calculator",
+ "changes": [
+  {
+   "type": "追加",
+   "text": "力の腕輪（5～47％）と生命のお守り（4～46％）は、一覧から選ぶほかに、数値を入力して指定できるようになりました。ルーレット、おみくじ、図鑑、比較など、選ぶ欄があるすべての場所で同じ操作です。「なし」は、欄を空にするか0を入れます。範囲外の数値は範囲内に直し、ゲームにない数値はいちばん近い段階に直します。これまでの保存値はそのまま使えます。",
+   "text_en": "Power Bracelet (5–47%) and Life Charm (4–46%) can now be typed as well as picked, everywhere the choice appears. Leave the box empty or enter 0 for none. Out-of-range values are brought into range, and values that do not exist in game move to the nearest level. Saved values are kept."
+  },
+  {
+   "type": "追加",
+   "text": "図鑑の「装備」に、強化の書の計算を追加しました。力の書・生命の書・守護の書・宝探しの書・狩人の書に対応しています。装備の今の値と、成功率100％・60％・20％の書の成功回数を入れると、強化後の値と残り強化回数の目安が出ます。合計7回を超える場合や、最大値を超える場合はお知らせします。入力内容はこの端末に保存します。",
+   "text_en": "Added an enhancement book calculator to the Equipment page of the Dex for all five books. Enter the current value and successes for the 100%, 60% and 20% books to see the result and the attempts left. It warns when you exceed 7 uses or the maximum. Inputs are saved on this device."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "version": "v60.6",
+ "date": "2026-12-26",
+ "title": "ヘラとゼウスの画像を追加",
+ "title_en": "Images for Hera and Zeus",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "ボスのヘラとゼウスの画像を追加しました。これで、すべてのボスに画像がそろいました。",
+   "text_en": "Added images for the bosses Hera and Zeus. Every boss now has an image."
+  }
+ ]
+}
