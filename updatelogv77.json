@@ -1,0 +1,18 @@
+{
+ "version": "v63",
+ "date": "2026-12-26",
+ "title": "季節テーマの飾りを豪華に",
+ "title_en": "Richer seasonal themes",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "お正月・春・夏・ハロウィンのテーマで、左上のルーレットマークをそれぞれの色と飾り（扇、桜、麦わら帽子、魔女の帽子）に変えました。",
+   "text_en": "The top-left wheel now has its own colors and accessory in the New Year, spring, summer and Halloween themes."
+  },
+  {
+   "type": "改善",
+   "text": "春・夏・ハロウィンのテーマに、画面上の吊り飾り、舞い落ちる飾り、下の景色を追加し、ボタンや枠の色もそれぞれの季節に合わせました。軽量モードや動きを減らす設定では、動きを止めます。",
+   "text_en": "Spring, summer and Halloween now have a hanging garland, falling items, scenery at the bottom, and matching buttons and panels. Motion stops in light or reduced-motion mode."
+  }
+ ]
+}
