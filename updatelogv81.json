@@ -1,0 +1,18 @@
+{
+ "version": "v66.5",
+ "date": "2026-12-27",
+ "title": "年賀状の移動とマイ装備の横長表示",
+ "title_en": "Card maker moved, wider My Gear",
+ "changes": [
+  {
+   "type": "変更",
+   "text": "年賀状メーカーを、おみくじルーレットから「お正月あそび」の「年賀状」タブに移しました。使い方は同じです。",
+   "text_en": "The New Year card maker moved from Omikuji Roulette to a new tab in New Year Games. It works the same way."
+  },
+  {
+   "type": "改善",
+   "text": "マイ装備の各枠を横いっぱいに広げ、項目を横に並べて、縦に長くならないようにしました。",
+   "text_en": "My Gear slots now use the full width with fields side by side, so they are much shorter."
+  }
+ ]
+}
