@@ -1,0 +1,18 @@
+{
+ "version": "v67",
+ "date": "2026-12-27",
+ "title": "除夜の鐘と振り返り映像を作り直し",
+ "title_en": "New bell finale and look-back movie",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "除夜の鐘を108回鳴らした後のホラー演出を作り直しました。百九つ目の鐘、障子に映る影、鳥居の回廊と、場面が進みます。",
+   "text_en": "Rebuilt the horror scene after the 108th bell: a 109th ring, shadows on paper screens, and a torii corridor."
+  },
+  {
+   "type": "改善",
+   "text": "「v1から振り返ってみよう」の映像を作り直しました。時間の中を進む背景に版ごとのカードが飛び出し、章の区切りと進み具合を表示します。最後は花火とモンスターの行進です。",
+   "text_en": "Rebuilt the look-back movie with a time tunnel, flying version cards, chapters, progress, and a fireworks parade ending."
+  }
+ ]
+}

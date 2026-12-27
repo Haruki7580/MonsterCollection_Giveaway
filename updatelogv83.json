@@ -1,0 +1,28 @@
+{
+ "version": "v67.5",
+ "date": "2026-12-27",
+ "title": "夜明けの景色と道中記を一新",
+ "title_en": "New dawn scenery and journey movie",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "除夜の鐘の夜明けの場面を描き込みました。星空から朝焼けへの変化、光の筋、雲、富士山、海への映り込み、鳥居、松、鶴を表示します。",
+   "text_en": "The dawn scene now has a richer sunrise with light rays, clouds, Mt. Fuji, reflections, a torii, pine and cranes."
+  },
+  {
+   "type": "改善",
+   "text": "v1からの振り返りを「モンコレ道中記」に作り替えました。モンスターたちが四季の道を歩き、版ごとの掛け軸を順に見ていきます。最後は鳥居と花火です。",
+   "text_en": "The look-back is now a journey: monsters walk through the seasons past a hanging scroll for each version, ending with a torii and fireworks."
+  },
+  {
+   "type": "追加",
+   "text": "モンコレ道中記で、歩くうちに仲間のモンスターが1体から24体まで増えます。版ごとのレベル、仲間の数、追加・改善・修正の件数を表示し、最後に成長のグラフを出します。",
+   "text_en": "The party now grows from 1 to 24 monsters. Level, party size and counts of additions, improvements and fixes are shown, ending with a growth chart."
+  },
+  {
+   "type": "改善",
+   "text": "道中記の景色を描き込みました。光の差す太陽、雲、富士山、重なる山、木々、石灯籠、道、星空を表示します。",
+   "text_en": "Richer journey scenery with sun rays, clouds, Mt. Fuji, layered hills, trees, stone lanterns, road and stars."
+  }
+ ]
+}
