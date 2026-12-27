@@ -1,0 +1,28 @@
+{
+ "version": "v64",
+ "date": "2026-12-27",
+ "title": "ステータス表示の統一と画面の調整",
+ "title_en": "Consistent stat display and layout fixes",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "HPと戦闘力は、途中で丸めずに計算し、表示するときだけ小数第1位まで（それより下は切り捨て）にそろえました。一部の伝説・幻は、基準の戦闘力をより細かい値にしました。",
+   "text_en": "HP and Power are now calculated without intermediate rounding and shown to one decimal place (rounded down). Some Legend and Mythic base Power values are now more precise."
+  },
+  {
+   "type": "変更",
+   "text": "おみくじなどの設定欄にあった計算方法の説明を非公開にしました。",
+   "text_en": "Removed the calculation explanation from the settings panels."
+  },
+  {
+   "type": "修正",
+   "text": "本の名前を「狩人の書」に統一しました。",
+   "text_en": "Unified the book name to Hunter's Book."
+  },
+  {
+   "type": "修正",
+   "text": "スマホで上のボタンが何行にも折れないように、2列に並べました。",
+   "text_en": "Top buttons are now arranged in two columns on phones."
+  }
+ ]
+}
