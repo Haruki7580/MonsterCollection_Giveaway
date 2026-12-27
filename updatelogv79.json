@@ -1,0 +1,13 @@
+{
+ "version": "v65",
+ "date": "2026-12-27",
+ "title": "マイ装備タブを追加",
+ "title_en": "New My Gear tab",
+ "changes": [
+  {
+   "type": "追加",
+   "text": "上のメニューに「マイ装備」を追加しました。通常（7枠）とボス戦（3枠）を切り替えて、名前を付けた編成をいくつでも作れます。モンスター、変異、レベル、凸数、装備を選ぶと、HP・攻撃力と合計を表示します。ツクヨミは2枠を使います。入力はこの端末に自動で保存し、編成は画像として保存できます。",
+   "text_en": "Added a My Gear tab. Switch between Normal (7 slots) and Boss (3 slots), make as many named sets as you like, and see HP, power and totals. Tsukuyomi uses two slots. Sets are saved on this device and can be saved as images."
+  }
+ ]
+}

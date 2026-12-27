@@ -1,0 +1,13 @@
+{
+ "version": "v66",
+ "date": "2026-12-27",
+ "title": "マイ装備のモンスター検索",
+ "title_en": "Monster search in My Gear",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "マイ装備で、モンスターを一覧から選ぶほかに、画像の一覧から名前やNo.（通常モンスターは1～80）で探せるようになりました。選んだモンスターは画像も表示します。",
+   "text_en": "In My Gear you can now search monsters in a picture grid by name or number (normal monsters 1–80), as well as pick from the list. The chosen monster's picture is shown."
+  }
+ ]
+}
