@@ -1,0 +1,13 @@
+{
+ "version": "v67.7",
+ "date": "2026-12-28",
+ "title": "年賀状の大きさを選べるように",
+ "title_en": "Choose the card size",
+ "changes": [
+  {
+   "type": "追加",
+   "text": "年賀状の大きさを、はがき・L判・2L判・正方形・スマホ壁紙から選ぶか、横と縦を自分で入力して決められるようにしました（mmまたはpx）。仕上がりを画面で確認して保存できます。",
+   "text_en": "You can now pick the New Year card size (postcard, L, 2L, square, phone wallpaper) or enter width and height in mm or px, with a preview before saving."
+  }
+ ]
+}

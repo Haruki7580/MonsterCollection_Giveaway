@@ -1,0 +1,13 @@
+{
+ "version": "v67.6",
+ "date": "2026-12-28",
+ "title": "ゼウスとヘラの2枠対応",
+ "title_en": "Zeus and Hera use two slots",
+ "changes": [
+  {
+   "type": "修正",
+   "text": "マイ装備の通常（7枠）で、ゼウスとヘラもツクヨミと同じく2枠を使うようにしました。空きが足りないときは選べません。保存済みの編成で枠が足りない場合は、お知らせを表示します。",
+   "text_en": "In My Gear Normal mode, Zeus and Hera now use two slots like Tsukuyomi. They cannot be picked without a free slot, and saved sets that no longer fit show a warning."
+  }
+ ]
+}
