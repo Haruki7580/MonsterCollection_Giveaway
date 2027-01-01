@@ -1,0 +1,13 @@
+{
+ "version": "v68.3",
+ "date": "2027-01-01",
+ "title": "新モンスター2体を追加",
+ "title_en": "Two new monsters",
+ "changes": [
+  {
+   "type": "追加",
+   "text": "伝説「メェデタ」（1/300K、HP96.9M、戦闘力4.8M）と、幻「ヘルベロス」（HP720M、戦闘力36M、ノーマルのみ）を追加しました。ボス戦の数値は分かっていないため、載せていません。画像は準備中です。",
+   "text_en": "Added Legend Medeta (1/300K, HP 96.9M, Power 4.8M) and Mythic Cerberus (HP 720M, Power 36M, normal only). Boss stats are unknown and not listed. Images are coming later."
+  }
+ ]
+}

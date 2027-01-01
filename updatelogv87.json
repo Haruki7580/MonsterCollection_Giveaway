@@ -1,0 +1,18 @@
+{
+ "version": "v68.1",
+ "date": "2026-12-28",
+ "title": "年越しカウントダウン画面を一新",
+ "title_en": "All-new New Year countdown",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "年越しカウントダウン画面を作り直しました。光の粒が数字や文字を形づくり、オーロラ、富士山、灯籠、仲間のモンスター、花火、初日の出で新年を迎えます。",
+   "text_en": "Rebuilt the countdown: particles form numbers and words, with aurora, Mt. Fuji, lanterns, monsters, fireworks and a sunrise."
+  },
+  {
+   "type": "改善",
+   "text": "記念写真で、置いたモンスターの大きさを1体ずつ調節できるようにしました。",
+   "text_en": "In Photo, each monster now has its own size slider."
+  }
+ ]
+}

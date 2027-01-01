@@ -1,0 +1,13 @@
+{
+ "version": "v68.2",
+ "date": "2026-12-28",
+ "title": "元日の訪問者をアニメーションに",
+ "title_en": "Animated New Year visitor",
+ "changes": [
+  {
+   "type": "改善",
+   "text": "元日の訪問者を作り直しました。ふすまが開いてモンスターが登場し、ポチ袋を開けると小判が舞い、今年の運勢が出ます。閉じるボタンは、画面の下の中央に大きく置いています。",
+   "text_en": "The New Year visitor is now animated: sliding doors, a monster entrance, an envelope that bursts into coins, and your fortune. A large close button sits at the bottom center."
+  }
+ ]
+}

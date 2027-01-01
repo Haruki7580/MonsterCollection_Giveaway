@@ -1,0 +1,38 @@
+{
+ "version": "v68",
+ "date": "2026-12-28",
+ "title": "隠し演出や記念写真など、まとめて追加",
+ "title_en": "Secrets, photos and more",
+ "changes": [
+  {
+   "type": "新機能",
+   "text": "左上のルーレットマークを続けて7回タップすると、隠し演出が起こります。",
+   "text_en": "Tap the top-left wheel 7 times for a secret."
+  },
+  {
+   "type": "新機能",
+   "text": "おみくじで「振っておみくじ」を使うと、解禁中はスマホを振って引けます。",
+   "text_en": "Shake your phone to draw an omikuji once it is open."
+  },
+  {
+   "type": "新機能",
+   "text": "お正月あそびに「記念写真」を追加しました。自分の写真にモンスターを置いて保存できます。写真は端末の外に送りません。",
+   "text_en": "New Photo tab: place monsters on your own photo and save it. Photos never leave your device."
+  },
+  {
+   "type": "新機能",
+   "text": "元日の訪問者を追加しました。1月1日に一度だけ現れます。設定の試し見は、1月1日0:00（日本時間）から使えます。",
+   "text_en": "A New Year visitor appears once on January 1. The preview in Settings unlocks at that time."
+  },
+  {
+   "type": "新機能",
+   "text": "マイ装備で、編成の複製と、2つの編成の戦闘力・HPの比較ができます。",
+   "text_en": "My Gear: duplicate sets and compare two of them."
+  },
+  {
+   "type": "改善",
+   "text": "モンコレ道中記で、ダイジェストと全部見るを選べるようになりました。",
+   "text_en": "The journey movie now offers a digest or the full version."
+  }
+ ]
+}
